@@ -14,7 +14,7 @@ Read one to do item:
 
 ```js
 /* router.js */
-/* add this code at the end of the file */
+/* add this code before router.all */
 router.get('/admin/todos/:id', (req, res) => {
   return res.status(200).json({
     _id: '15dfa12b-bb94-4a3a-92e3-682f9bb49360',
@@ -31,7 +31,7 @@ Read many to do items:
 
 ```js
 /* router.js */
-/* add this code at the end of the file */
+/* add this code before router.all */
 router.get('/admin/todos', (req, res) => {
   return res.status(200).json({
     pageParams: {
