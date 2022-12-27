@@ -1,4 +1,4 @@
-This short tutorial will explain how to mock API data when for your React app when you don't have a real API ready.
+This short tutorial will explain how to mock API data for your React app when you don't have a real API ready.
 
 ## Guidelines
 
