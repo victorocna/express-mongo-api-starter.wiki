@@ -9,7 +9,7 @@ Welcome! This wiki tries to make a great presentation of this API template and a
 - How to mock API data
 - How to return data from the API
 - How to secure your API
-- and many more in the future
+- and many more
 
 ## Packages used
 
